@@ -1,4 +1,4 @@
-# [Project Name]
+# DIY-CALCULATOR
 
 A browser-based multi-calculator for home projects, DIY planning, and practical sizing/estimation work.
 
@@ -10,6 +10,12 @@ The app focuses on calculators that are genuinely useful in practice, especially
 - rough sizing guidance is helpful,
 - calculations depend on a few related inputs,
 - multiple derived values can be populated automatically from partial inputs.
+
+## Screenshot 1
+![Screenshot 1](./screenshot-1.png)
+
+## Screenshot 2
+![Screenshot 2](./screenshot-2.png)
 
 ## Goals
 
